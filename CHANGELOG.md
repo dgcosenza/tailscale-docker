@@ -6,6 +6,15 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 ## [1.106.7] - 2026-12-26
 
+### Automated Daily Build
+- Verified components: Tailscale `1.106.7`, Go Toolchain `1.27.5`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (19 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/tailscale@sha256:98e00bed4244274503770e2a062a2bfaa12074796844d2325cd9eb8adbf69b0d` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+## [1.106.7] - 2026-12-26
+
 ### Initial Hardened Multi-Arch Release
 - Added hardened, source-built multi-arch (`linux/amd64`, `linux/arm64`) Tailscale (`1.106.7`) image (`tailscale`, `tailscaled`, and `containerboot`) on flattened Debian 13 (`trixie-slim`).
 - Compiled all three static Go binaries (`CGO_ENABLED=0`, `-trimpath`, `-tags="ts_kube,ts_package_container"`) using a SHA-256-verified official Go toolchain with patched Go module dependencies and minimal runtime networking utilities (`ca-certificates`, `iproute2`, `iptables`, `nftables`, `tzdata`).
