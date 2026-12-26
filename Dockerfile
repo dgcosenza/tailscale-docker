@@ -47,8 +47,9 @@ RUN set -eux; \
     export PATH="/usr/local/go/bin:${PATH}"; \
     git clone --depth 1 --branch "v${TAILSCALE_VERSION}" https://github.com/tailscale/tailscale.git /src; \
     VERSION_GIT_HASH="$(git rev-parse HEAD)"; \
+    VERSION_SHORT_HASH="$(git rev-parse --short=9 HEAD)"; \
     VERSION_SHORT="${TAILSCALE_VERSION}"; \
-    VERSION_LONG="${TAILSCALE_VERSION}-t${VERSION_GIT_HASH:0:9}"; \
+    VERSION_LONG="${TAILSCALE_VERSION}-t${VERSION_SHORT_HASH}"; \
     GOTOOLCHAIN=local go get \
         golang.org/x/net@v0.65.0 \
         golang.org/x/crypto@v0.62.0 \
