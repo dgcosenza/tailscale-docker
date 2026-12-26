@@ -1,0 +1,53 @@
+services:
+  # Kernel TUN mode (recommended for subnet routing, exit nodes, and native performance)
+  tailscale:
+    image: dgcosenza/tailscale:latest
+    container_name: tailscale
+    hostname: tailscale-node
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_ADMIN
+      - SYS_MODULE
+    security_opt:
+      - no-new-privileges:true
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    environment:
+      TZ: "Etc/UTC"
+      TS_AUTHKEY: "${TS_AUTHKEY:?set TS_AUTHKEY in .env}"
+      TS_STATE_DIR: "/var/lib/tailscale"
+      TS_USERSPACE: "false"
+      TS_EXTRA_ARGS: "--advertise-tags=tag:container"
+    volumes:
+      - tailscale_state:/var/lib/tailscale
+
+  # Unprivileged userspace networking mode (no NET_ADMIN, no /dev/net/tun)
+  tailscale-userspace:
+    image: dgcosenza/tailscale:latest
+    container_name: tailscale-userspace
+    hostname: tailscale-userspace
+    profiles: ["userspace"]
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:size=64m
+      - /var/run/tailscale:size=16m
+    environment:
+      TZ: "Etc/UTC"
+      TS_AUTHKEY: "${TS_AUTHKEY:?set TS_AUTHKEY in .env}"
+      TS_STATE_DIR: "/var/lib/tailscale"
+      TS_USERSPACE: "true"
+      TS_SOCKS5_SERVER: "127.0.0.1:1055"
+      TS_OUTBOUND_HTTP_PROXY_LISTEN: "127.0.0.1:1056"
+    volumes:
+      - tailscale_userspace_state:/var/lib/tailscale
+
+volumes:
+  tailscale_state:
+  tailscale_userspace_state:
