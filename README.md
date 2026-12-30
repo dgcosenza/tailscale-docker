@@ -62,10 +62,10 @@ A hardened, source-built, multi-arch **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 63.4 MB, arm64: 61.5 MB` |
-| Last verified build (UTC) | `2026-12-29` |
-| Published multi-arch digest | `dgcosenza/tailscale@sha256:484f55daf3ddf7144e9784b0079b4d2f7293770c63c26e193ddd74b1396dc9eb` |
-| GHCR mirror | `ghcr.io/dgcosenza/tailscale@sha256:484f55daf3ddf7144e9784b0079b4d2f7293770c63c26e193ddd74b1396dc9eb` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/tailscale@sha256:484f55daf3ddf7144e9784b0079b4d2f7293770c63c26e193ddd74b1396dc9eb` |
+| Last verified build (UTC) | `2026-12-30` |
+| Published multi-arch digest | `dgcosenza/tailscale@sha256:9121ff4f6fbcb5a2119fc7758bb22c4cf16e14eac8616c6883d35a061eefdc6a` |
+| GHCR mirror | `ghcr.io/dgcosenza/tailscale@sha256:9121ff4f6fbcb5a2119fc7758bb22c4cf16e14eac8616c6883d35a061eefdc6a` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/tailscale@sha256:9121ff4f6fbcb5a2119fc7758bb22c4cf16e14eac8616c6883d35a061eefdc6a` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (19 upstream-unfixed) |
 

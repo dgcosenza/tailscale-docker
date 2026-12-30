@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/tailscale` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [1.106.7] - 2026-12-30
+
+### Automated Daily Build
+- Verified components: Tailscale `1.106.7`, Go Toolchain `1.27.5`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (19 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/tailscale@sha256:9121ff4f6fbcb5a2119fc7758bb22c4cf16e14eac8616c6883d35a061eefdc6a` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [1.106.7] - 2026-12-29
 
 ### Automated Daily Build
