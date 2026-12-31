@@ -62,14 +62,14 @@ A hardened, source-built, multi-arch **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 63.4 MB, arm64: 61.5 MB` |
-| Last verified build (UTC) | `2026-12-30` |
-| Published multi-arch digest | `dgcosenza/tailscale@sha256:9121ff4f6fbcb5a2119fc7758bb22c4cf16e14eac8616c6883d35a061eefdc6a` |
-| GHCR mirror | `ghcr.io/dgcosenza/tailscale@sha256:9121ff4f6fbcb5a2119fc7758bb22c4cf16e14eac8616c6883d35a061eefdc6a` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/tailscale@sha256:9121ff4f6fbcb5a2119fc7758bb22c4cf16e14eac8616c6883d35a061eefdc6a` |
+| Last verified build (UTC) | `2026-12-31` |
+| Published multi-arch digest | `dgcosenza/tailscale@sha256:da270fa1cf5e1b21bc02a7b651d6ae49ceb59a78bd21b498861c333ccf206e23` |
+| GHCR mirror | `ghcr.io/dgcosenza/tailscale@sha256:da270fa1cf5e1b21bc02a7b651d6ae49ceb59a78bd21b498861c333ccf206e23` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/tailscale@sha256:da270fa1cf5e1b21bc02a7b651d6ae49ceb59a78bd21b498861c333ccf206e23` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (19 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (20 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715`, `CVE-2026-146838`, `CVE-2026-154739` (+9 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715`, `CVE-2026-146838`, `CVE-2026-154739` (+10 more in CI artifacts).
 <!-- versions:end -->
 
 ---
