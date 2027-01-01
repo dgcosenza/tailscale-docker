@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Networking, DNS & VPN):** Zero-config WireGuard mesh VPN client, subnet router, and exit node container for securely connecting Docker stacks and remote servers over Tailscale or Headscale.
+
 A hardened, source-built, multi-arch **Debian 13 (`trixie-slim`)** container image of [Tailscale](https://github.com/tailscale/tailscale) (`tailscale`, `tailscaled`, and `containerboot`) for WireGuard-based mesh VPN connectivity, subnet routing, exit nodes, and sidecar proxies. Compiled natively from official tagged Go source with a SHA-256-verified official Go toolchain and flattened onto a minimal Debian 13 runtime. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/tailscale`](https://hub.docker.com/r/dgcosenza/tailscale)
